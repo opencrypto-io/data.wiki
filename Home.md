@@ -43,7 +43,7 @@ TODO
     * `team.roles`
         * [DPR-7] Roles is separated by comma (`,`). For example: `Co-founder, CEO`.
 * `whitepapers`
-    * [DPR-8] Only whitepapers created direcly by project. One document = one `whitepaper`.
+    * [DPR-8] Only whitepapers created direcly by project. One document = one whitepapers item.
     * `whitepapers.url`
         * [DPR-9] Only direct link to specific document/PDF.
 * `tags` - TODO
