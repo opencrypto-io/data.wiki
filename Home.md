@@ -25,9 +25,6 @@ TODO
           custom/forum: https://forum.project.org    # valid
           custom/anything: https://anything.org      # valid too
           ```
-* `start_date` / `end_date`
-    * [DCP-2] Dates are written in format `YYYY-MM-DD`. For example: `2018-07-31`.
-
 ### Project 
 * `id`
     * [DPR-1] Don't fill. Its automatically generated from project directory name.
@@ -58,6 +55,5 @@ TODO
 
 ### WebIDs definition (webids.yaml)
 
-* [WI-1] Don't create duplicate definitions, firstly look if definition not exists.
-* Services with more types of webids:
-    * [WI-2] Separate webids item for each purpose. Main purpose is without suffix, other purposes is written with `/<purpose>` suffix. For example: `reddit` webid points to Reddit thread and `reddit/user` points to Reddit user profile.
+* Same service with more types of webids:
+    * [WI-1] Separate webids item for each purpose. Main purpose is without suffix, other purposes is written with `/<purpose>` suffix. For example: `reddit` webid points to Reddit thread and `reddit/user` points to Reddit user profile.
