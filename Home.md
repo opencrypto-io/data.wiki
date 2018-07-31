@@ -61,4 +61,4 @@ TODO
 ### WebIDs definition (webids.yaml)
 
 #### Same service with more types of webids
-* [WI-1] Separate webids item for each purpose. Main purpose is without suffix, other purposes is written with `/<purpose>` suffix. For example: `reddit` webid points to Reddit thread and `reddit/user` points to Reddit user profile.
+* [DWI-1] Separate webids item for each purpose. Main purpose is without suffix, other purposes is written with `/<purpose>` suffix. For example: `reddit` webid points to Reddit thread and `reddit/user` points to Reddit user profile.
