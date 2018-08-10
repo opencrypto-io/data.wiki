@@ -31,7 +31,6 @@ TODO
 * [DPR-2] Must be official name, usually with capital letter.
 #### `project.web`
 * [DPR-3] Only official web page(s).
-* [DPR-4] Use array only when there is 2 or more items.
 #### `project.team`
 * [DPR-5] Only humans, please.
 #### `project.team.name`
