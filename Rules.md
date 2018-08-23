@@ -1,6 +1,4 @@
 
-# Rules
-
 ## Git workflow
 ### Commits
 * [GC-1] Split changes to separate commits by project.
