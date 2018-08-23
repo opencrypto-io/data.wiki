@@ -1,25 +1,29 @@
 
-**Projects**<br />
- *Name*<br />
- [Coin of View](http://coinofview.com/)<br />
- [Forks](https://forks.net/list)<br />
- *Start date*<br />
- [Coin of View](http://coinofview.com/)<br />
- [Coinpaprika](https://coinpaprika.com/)<br />
- [CryptoCompare.com](https://www.cryptocompare.com/)<br />
- [Forks](https://forks.net/list)<br />
- *Web*<br />
- [CoinCheckup](https://coincheckup.com/)<br />
- [CoinMarketCap](https://www.coinmarketcap.com/)<br />
- [Coinpaprika](https://coinpaprika.com/)<br />
- [Cointabb](https://cointabb.com/)<br />
- [coin.fyi](https://coin.fyi/)<br />
- [CryptoCompare.com](https://www.cryptocompare.com/)<br />
- [Datnoid](https://www.datnoid.com/)<br />
- [Forks](https://forks.net/list)<br />
- [Live Coin Watch](https://www.livecoinwatch.com/)<br />
- [stakingrewards.com](https://stakingrewards.com/)<br />
- **Assets**<br />
+## Projects
+
+### Name
+* [Coin of View](http://coinofview.com/)
+* [Forks](https://forks.net/list)
+
+### Start date
+* [Coin of View](http://coinofview.com/)
+* [Coinpaprika](https://coinpaprika.com/)
+* [CryptoCompare.com](https://www.cryptocompare.com/)
+* [Forks](https://forks.net/list)
+
+### Web
+* [CoinCheckup](https://coincheckup.com/)
+* [CoinMarketCap](https://www.coinmarketcap.com/)
+* [Coinpaprika](https://coinpaprika.com/)
+* [Cointabb](https://cointabb.com/)
+* [coin.fyi](https://coin.fyi/)
+* [CryptoCompare.com](https://www.cryptocompare.com/)
+* [Datnoid](https://www.datnoid.com/)
+* [Forks](https://forks.net/list)
+* [Live Coin Watch](https://www.livecoinwatch.com/)
+* [stakingrewards.com](https://stakingrewards.com/)
+
+**Assets**<br />
   *Symbol*<br />
   [CoinCheckup](https://coincheckup.com/)<br />
   [CoinMarketCap](https://www.coinmarketcap.com/)<br />
