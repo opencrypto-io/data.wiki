@@ -1,4 +1,3 @@
-## Sources
 
 **Projects**<br />
  *Name*<br />
